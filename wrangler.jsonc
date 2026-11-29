@@ -1,0 +1,7 @@
+// Panacea MedWeb en Cloudflare (dueño 28-nov-2026: se muda desde Vercel). Página estática; publicar con: npx wrangler@4 deploy
+{
+  "name": "medweb-app",
+  "compatibility_date": "2026-11-27",
+  "routes": [{ "pattern": "medweb.sermedpa.com", "custom_domain": true }],
+  "assets": { "directory": "./", "not_found_handling": "single-page-application" }
+}
